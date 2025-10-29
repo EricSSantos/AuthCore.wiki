@@ -1,2 +1,2 @@
-## AuthCore Wiki
+### **🔐 AuthCore Wiki**
 
